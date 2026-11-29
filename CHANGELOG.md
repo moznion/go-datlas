@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.2.1](https://github.com/moznion/go-datlas/compare/v0.2.0...v0.2.1) - 2026-11-29
+
+- deps: Bump golang.org/x/tools from 0.52.0 to 0.53.0 in the go-modules group across 1 directory by @dependabot[bot] in https://github.com/moznion/go-datlas/pull/29
+
 ## [v0.2.0](https://github.com/moznion/go-datlas/compare/v0.1.0...v0.2.0) - 2026-11-24
 
 - ci: attach attested cross-built binaries to tagpr releases by @moznion in https://github.com/moznion/go-datlas/pull/25
